@@ -1,6 +1,0 @@
-{
-  "name": "CampusNet",
-  "description": "Smart Campus Network Fault Detection & Recovery System — interactive virtual campus network simulation, dashboard monitoring, and topology visualization.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
